@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Hassan 👋
 
-<!--
-**hassanyasin28/hassanyasin28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile and web developer. I build and maintain RydeMinder.
 
-Here are some ideas to get you started:
+### RydeMinder
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+RydeMinder is a vehicle maintenance app for cars and bikes: service reminders by date or distance, a full service history, fuel economy and running costs, and a place for registration, insurance and licence documents. It works offline and syncs when you are back online.
+
+Website: https://rydeminder.com
+
+Car care guides: https://rydeminder.com/blog
+
+Help and FAQs: https://rydeminder.com/help
+
+Videos: https://rydeminder.com/videos
+
+Built with Flutter, Firebase and Next.js.
